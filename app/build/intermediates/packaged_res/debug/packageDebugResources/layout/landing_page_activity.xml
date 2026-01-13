@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/landing_ROOT"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.landing.LandingActivity">
+
+        <!-- Background -->
+        <ImageView
+            android:id="@+id/landing_IMG_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/desert_road" />
+
+        <!-- Dark overlay for readability -->
+        <View
+            android:id="@+id/landing_VIEW_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66000000" />
+
+        <!-- Main translucent panel -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/landing_CARD"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="22dp"
+            app:cardBackgroundColor="#33000000"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="8dp"
+            app:strokeColor="#55FFFFFF"
+            app:strokeWidth="1dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="16dp">
+
+                        <!-- Header -->
+                        <LinearLayout
+                            android:id="@+id/landing_LAY_header"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/landing_LBL_title"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:letterSpacing="0.08"
+                                    android:shadowColor="#AA000000"
+                                    android:shadowDx="0"
+                                    android:shadowDy="3"
+                                    android:shadowRadius="6"
+                                    android:text="WELCOME"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="44sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/landing_LBL_subtitle"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:gravity="center"
+                                    android:text="Dodge obstacles • Collect points"
+                                    android:textColor="#CCFFFFFF"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/landing_LBL_hint"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:gravity="center"
+                                    android:text="Choose controls, then press START"
+                                    android:textColor="#99FFFFFF"
+                                    android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <!-- Settings / Controls card -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/landing_CARD_settings"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/landing_LAY_header"
+                            android:layout_marginTop="16dp"
+                            app:cardBackgroundColor="#77000000"
+                            app:cardCornerRadius="18dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#40FFFFFF"
+                            app:strokeWidth="1dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:padding="12dp">
+
+                                        <!-- Player name -->
+                                        <TextView
+                                            android:id="@+id/landing_LBL_name"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:text="Player name:"
+                                            android:textColor="#E6FFFFFF"
+                                            android:textSize="18sp"
+                                            android:textStyle="bold" />
+
+
+                                        <com.google.android.material.textfield.TextInputLayout
+                                            android:id="@+id/landing_TIL_name"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginTop="8dp"
+                                            app:boxBackgroundMode="outline"
+                                            app:boxCornerRadiusBottomEnd="14dp"
+                                            app:boxCornerRadiusBottomStart="14dp"
+                                            app:boxCornerRadiusTopEnd="14dp"
+                                            app:boxCornerRadiusTopStart="14dp"
+                                            app:boxStrokeColor="#80FFFFFF"
+                                            app:hintEnabled="false">
+
+                                                <com.google.android.material.textfield.TextInputEditText
+                                                    android:id="@+id/landing_EDT_name"
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:hint="Enter your name"
+                                                    android:inputType="textPersonName"
+                                                    android:maxLines="1"
+                                                    android:textColor="@android:color/white"
+                                                    android:textColorHint="#80FFFFFF" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+                                        <!-- spacing -->
+                                        <View
+                                            android:layout_width="match_parent"
+                                            android:layout_height="14dp" />
+
+                                        <!-- Hard Mode row -->
+                                        <RelativeLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content">
+
+                                                <TextView
+                                                    android:id="@+id/landing_LBL_hard_mode"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_alignParentStart="true"
+                                                    android:layout_centerVertical="true"
+                                                    android:text="Hard Mode"
+                                                    android:textColor="@android:color/white"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold" />
+
+                                                <androidx.appcompat.widget.SwitchCompat
+                                                    android:id="@+id/landing_SW_hard_mode"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_alignParentEnd="true"
+                                                    android:layout_centerVertical="true"
+                                                    android:text="ON"
+                                                    android:textColor="@android:color/white" />
+                                        </RelativeLayout>
+
+                                        <!-- spacing -->
+                                        <View
+                                            android:layout_width="match_parent"
+                                            android:layout_height="14dp" />
+
+                                        <!-- Choose controls prompt -->
+                                        <TextView
+                                            android:id="@+id/landing_LBL_choose_controls"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:text="Choose controls:"
+                                            android:textColor="#E6FFFFFF"
+                                            android:textSize="18sp"
+                                            android:textStyle="bold" />
+
+                                        <!-- spacing -->
+                                        <View
+                                            android:layout_width="match_parent"
+                                            android:layout_height="8dp" />
+
+                                        <!-- Two buttons: Tilt / Arrows -->
+                                        <LinearLayout
+                                            android:id="@+id/landing_LAY_controls_buttons"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:orientation="horizontal">
+
+                                                <com.google.android.material.button.MaterialButton
+                                                    android:id="@+id/landing_BTN_controls_tilt"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="44dp"
+                                                    android:layout_weight="1"
+                                                    android:text="TILT"
+                                                    android:textAllCaps="true"
+                                                    android:textColor="@android:color/white"
+                                                    android:textStyle="bold"
+                                                    app:backgroundTint="#FF1B1B1B"
+                                                    app:cornerRadius="14dp"
+                                                    app:rippleColor="#40FFFFFF" />
+
+                                                <View
+                                                    android:layout_width="10dp"
+                                                    android:layout_height="1dp" />
+
+                                                <com.google.android.material.button.MaterialButton
+                                                    android:id="@+id/landing_BTN_controls_arrows"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="44dp"
+                                                    android:layout_weight="1"
+                                                    android:text="ARROWS"
+                                                    android:textAllCaps="true"
+                                                    android:textColor="@android:color/white"
+                                                    android:textStyle="bold"
+                                                    app:backgroundTint="#00000000"
+                                                    app:cornerRadius="14dp"
+                                                    app:rippleColor="#30FFFFFF"
+                                                    app:strokeColor="#80FFFFFF"
+                                                    app:strokeWidth="1dp" />
+
+                                        </LinearLayout>
+
+                                </LinearLayout>
+
+                        </com.google.android.material.card.MaterialCardView>
+
+
+                        <!-- Bottom buttons -->
+                        <LinearLayout
+                            android:id="@+id/landing_LAY_buttons"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:orientation="vertical">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/landing_BTN_start"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="52dp"
+                                    android:text="START"
+                                    android:textAllCaps="true"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    app:backgroundTint="#FF1B1B1B"
+                                    app:cornerRadius="18dp"
+                                    app:rippleColor="#40FFFFFF" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/landing_BTN_scoreboard"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="48dp"
+                                    android:layout_marginTop="10dp"
+                                    android:text="SCORE BOARD"
+                                    android:textAllCaps="true"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="14sp"
+                                    app:backgroundTint="#00000000"
+                                    app:cornerRadius="18dp"
+                                    app:rippleColor="#30FFFFFF"
+                                    app:strokeColor="#80FFFFFF"
+                                    app:strokeWidth="1dp" />
+                        </LinearLayout>
+
+                </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+</RelativeLayout>

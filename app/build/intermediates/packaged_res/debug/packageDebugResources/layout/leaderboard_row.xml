@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="#22000000"
+    app:strokeColor="#40FFFFFF"
+    app:strokeWidth="1dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+                <!-- Location button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/row_BTN_location"
+                    android:layout_width="110dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:text="Location"
+                    app:backgroundTint="#FF1B1B1B"
+                    android:textAllCaps="false"
+                    android:textSize="13sp"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="20dp"
+                    app:rippleColor="#40FFFFFF" />
+
+                <!-- Score -->
+                <TextView
+                    android:id="@+id/row_LBL_score"
+                    android:layout_width="64dp"
+                    android:layout_height="wrap_content"
+                    android:layout_toStartOf="@id/row_BTN_location"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="10dp"
+                    android:gravity="center"
+                    android:text="0000"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+
+                <!-- Name + location text -->
+                <LinearLayout
+                    android:id="@+id/row_LAY_left"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_toStartOf="@id/row_LBL_score"
+                    android:layout_centerVertical="true"
+                    android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/row_LBL_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Player"
+                            android:textColor="@android:color/white"
+                            android:textStyle="bold"
+                            android:textSize="16sp"
+                            android:maxLines="1"
+                            android:ellipsize="end" />
+
+                        <TextView
+                            android:id="@+id/row_LBL_location"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="Tel Aviv, IL"
+                            android:textColor="#B3FFFFFF"
+                            android:textSize="12sp"
+                            android:maxLines="1"
+                            android:ellipsize="end" />
+
+                </LinearLayout>
+
+        </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

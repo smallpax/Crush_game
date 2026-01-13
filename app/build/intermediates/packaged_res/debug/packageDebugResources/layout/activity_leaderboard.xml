@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/leaderboard_ROOT"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.leaderboard.LeaderboardActivity">
+
+        <!-- Background (match Landing) -->
+        <ImageView
+            android:id="@+id/leaderboard_IMG_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/desert_road" />
+
+        <!-- Dark overlay for readability -->
+        <View
+            android:id="@+id/leaderboard_VIEW_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#66000000" />
+
+        <!-- Main translucent panel (same "frame" as Landing) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/leaderboard_CARD"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="22dp"
+            app:cardBackgroundColor="#33000000"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="8dp"
+            app:strokeColor="#55FFFFFF"
+            app:strokeWidth="1dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="16dp">
+
+                        <!-- Header -->
+                        <LinearLayout
+                            android:id="@+id/leaderboard_LAY_header"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/leaderboard_LBL_title"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:letterSpacing="0.06"
+                                    android:shadowColor="#AA000000"
+                                    android:shadowDx="0"
+                                    android:shadowDy="3"
+                                    android:shadowRadius="6"
+                                    android:text="LEADERBOARD"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="34sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/leaderboard_LBL_subtitle"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:gravity="center"
+                                    android:text="Top 10 best runs"
+                                    android:textColor="#CCFFFFFF"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Scores panel -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/leaderboard_PANEL"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_below="@id/leaderboard_LAY_header"
+                            android:layout_above="@id/leaderboard_MAP_container"
+                            android:layout_marginTop="14dp"
+                            android:layout_marginBottom="14dp"
+                            app:cardBackgroundColor="#77000000"
+                            app:cardCornerRadius="18dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#40FFFFFF"
+                            app:strokeWidth="1dp">
+
+                                <androidx.recyclerview.widget.RecyclerView
+                                    android:id="@+id/leaderboard_RV_scores"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:clipToPadding="false"
+                                    android:padding="12dp"
+                                    tools:listitem="@layout/leaderboard_row" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Map / location preview container (keeps your existing integration) -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/leaderboard_MAP_container"
+                            android:layout_width="match_parent"
+                            android:layout_height="140dp"
+                            android:layout_above="@id/leaderboard_LAY_buttons"
+                            android:layout_marginBottom="14dp"
+                            app:cardBackgroundColor="#77000000"
+                            app:cardCornerRadius="18dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#40FFFFFF"
+                            app:strokeWidth="1dp">
+
+                                <androidx.fragment.app.FragmentContainerView
+                                    android:id="@+id/leaderboard_MAP_fragment"
+                                    android:name="com.example.endlessrunnergame.fragments.MapFragment"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="140dp" />
+
+
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- Bottom buttons (Landing-style) -->
+                        <LinearLayout
+                            android:id="@+id/leaderboard_LAY_buttons"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:orientation="horizontal">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/leaderboard_BTN_back"
+                                    android:layout_width="0dp"
+                                    android:layout_height="52dp"
+                                    android:layout_weight="1"
+                                    android:text="BACK"
+                                    android:textAllCaps="true"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="14sp"
+                                    app:backgroundTint="#00000000"
+                                    app:cornerRadius="18dp"
+                                    app:rippleColor="#30FFFFFF"
+                                    app:strokeColor="#80FFFFFF"
+                                    app:strokeWidth="1dp" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/leaderboard_BTN_play"
+                                    android:layout_width="0dp"
+                                    android:layout_height="52dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_weight="1"
+                                    android:text="PLAY"
+                                    android:textAllCaps="true"
+                                    android:textColor="@android:color/white"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold"
+                                    app:backgroundTint="#FF1B1B1B"
+                                    app:cornerRadius="18dp"
+                                    app:rippleColor="#40FFFFFF" />
+                        </LinearLayout>
+
+                </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+</RelativeLayout>

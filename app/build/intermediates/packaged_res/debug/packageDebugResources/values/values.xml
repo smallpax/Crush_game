@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="button_black">#0E0E0E</color>
+    <color name="ic_launcher_background">#F4B320</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFC107</color>
+    <string name="app_name">EndlessRunnerGame</string>
+    <string name="button_left"/>
+    <string name="button_right">button right</string>
+    <string name="defualt_score">0</string>
+    <string name="google_maps_key">AIzaSyAET4ZlRXubzqts1A-w8w10uAIkS0X6o4E</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <style name="Base.Theme.EndlessRunnerGame" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.EndlessRunnerGame" parent="Base.Theme.EndlessRunnerGame"/>
+</resources>

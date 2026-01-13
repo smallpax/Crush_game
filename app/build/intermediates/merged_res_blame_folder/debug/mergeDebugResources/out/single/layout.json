@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\activity_maps.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_maps.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.endlessrunnergame.app-mergeDebugResources-3:/layout/landing_page_activity.xml",
+        "source": "com.example.endlessrunnergame.app-main-6:/layout/landing_page_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\leaderboard_row.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\leaderboard_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\fragment_maps.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\fragment_maps.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\landing_page_activity.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\landing_page_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-mergeDebugResources-3:\\layout\\activity_leaderboard.xml",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_leaderboard.xml"
+    }
+]

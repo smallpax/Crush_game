@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.endlessrunnergame.app-debug-4:/layout_landing_page_activity.xml.flat",
+        "source": "com.example.endlessrunnergame.app-main-6:/layout/landing_page_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_gear_.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\gear_.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_activity_maps.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_maps.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_landing_page_activity.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\landing_page_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_fragment_maps.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\fragment_maps.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_yellow_car.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\yellow_car.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_activity_leaderboard.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\activity_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\raw_car_crash.mp3.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\raw\\car_crash.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_arrow_left.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\arrow_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_arrow_right.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_desert_road5.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\desert_road5.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\layout_leaderboard_row.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\layout\\leaderboard_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_boulder.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\boulder.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_pixel_heart.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\pixel_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\drawable_desert_road.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\drawable\\desert_road.xml"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Alex Melnikov\\.gradle\\daemon\\8.13\\com.example.endlessrunnergame.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]
